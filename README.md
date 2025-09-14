@@ -120,6 +120,24 @@ Contributions are welcome! Please submit a pull request or open an issue for any
 
 [![Contributors](https://contrib.rocks/image?repo=A-Akhil/CertiMaster)](https://github.com/A-Akhil/CertiMaster/graphs/contributors)
 
+## How to Contribute
+We welcome contributions from everyone!
+
+### Ways you can help:
+- Improve documentation (README, setup instructions, add screenshots)
+- Open issues for bugs or feature requests
+- Work on issues labeled `good first issue`
+- Fix typos or improve comments in code
+- Add tests to increase coverage
+
+### Steps to contribute:
+1. Fork the repo and clone it
+2. Create a new branch: `git checkout -b feature/my-change`
+3. Make your changes
+4. Commit: `git commit -m "feat: added my new feature"`
+5. Push: `git push origin feature/my-change`
+6. Open a Pull Request
+
 ## License
 This project is licensed under the MIT License. See the LICENSE file for details.
 
